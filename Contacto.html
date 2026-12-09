@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Graphel Web</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Graphel <span>Web</span></a>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html" class="actual">Contacto</a> <!-- aquí la página actual es Contacto -->
+      </nav>
+    </div>
+  </header>
+
+  <section class="boletin">
+    <div class="contenedor">
+      <h2>Suscríbete a nuestro boletín</h2>
+      <form action="#" method="post">
+        <input type="email" name="correo" placeholder="Ingresa tu correo electrónico" aria-label="Correo electrónico" required>
+        <button type="submit">Suscríbete</button>
+      </form>
+    </div>
+  </section>
+
+  <main class="principal">
+    <div class="contenedor">
+
+      <section class="contenido">
+        <h1 class="titulo-pagina">Contacto</h1>
+
+        <!-- FORMULARIO: cada <label for="x"> se enlaza con su <input id="x"> -->
+        <form action="#" method="post">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="Ingresa tu correo electrónico" required>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu teléfono">
+          </div>
+
+          <div class="campo">
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" name="asunto" placeholder="Ingresa el asunto" required>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+          </div>
+
+          <button type="submit" class="boton-enviar">Enviar</button>
+        </form>
+      </section>
+
+      <aside class="barra-lateral">
+        <div class="panel-oscuro">
+          <h2>Qué hacemos</h2>
+          <p>Diseñamos y desarrollamos sitios web a la medida para pequeñas y medianas empresas del Quindío. Acompañamos cada proyecto desde la idea inicial hasta su publicación.</p>
+        </div>
+        <img class="mapa" src="images/mapaGoogle.png" alt="Mapa con la ubicación de Graphel Web en Armenia, Quindío">
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>Graphel Web © 2026. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
