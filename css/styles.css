@@ -354,3 +354,42 @@ img { display: block; max-width: 100%; }
   font-size: 14px;
   cursor: pointer;
 }
+/* ---------- 5. DISTRIBUCION DE PAGINAS INTERNAS ---------- */
+.principal {
+  padding: 20px 0 30px;
+}
+
+.principal .contenedor {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.contenido {
+  flex: 1;
+  min-width: 0;
+}
+
+.barra-lateral {
+  flex: none;
+  width: 320px;
+}
+
+.titulo-pagina {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+/* ---------- 6. PANEL OSCURO "QUE HACEMOS" ---------- */
+.panel-oscuro {
+  background: #35424a;
+  color: #ffffff;
+  padding: 30px 15px;
+}
+
+.panel-oscuro h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
