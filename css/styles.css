@@ -198,3 +198,52 @@ button {
   margin-bottom: 18px;
   font-size: 18px;
 }
+
+/* ========== 7. Páginas internas ========== */
+.page-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 20px 0 30px;
+}
+
+.page-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.sidebar {
+  flex: 0 0 320px;
+}
+
+.page-title {
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+.panel {
+  padding: 30px 15px;
+  background-color: var(--panel);
+  color: var(--white);
+}
+
+.panel h2 {
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+/* ========== 8. Nosotros ========== */
+.intro {
+  margin-bottom: 15px;
+}
+
+.highlight {
+  margin-bottom: 10px;
+  padding: 15px;
+  background-color: var(--panel);
+  color: var(--white);
+}
+
+.content-image {
+  width: 100%;
+}
