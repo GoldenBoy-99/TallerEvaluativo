@@ -312,3 +312,45 @@ img { display: block; max-width: 100%; }
   color: #1293d4;
   font-weight: bold;
 }
+/* ---------- 4. FRANJA DEL BOLETIN ---------- */
+.boletin {
+  background: #24282b;
+  padding: 25px 0;
+}
+
+.boletin .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boletin h2 {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.boletin form {
+  display: flex;
+  gap: 6px;
+}
+
+.boletin input {
+  width: 260px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.boletin button {
+  height: 38px;
+  padding: 0 20px;
+  border: none;
+  background: #e8491d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
