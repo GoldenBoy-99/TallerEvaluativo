@@ -276,3 +276,39 @@ img { display: block; max-width: 100%; }
   max-width: 1080px;
   margin: 0 auto;
 }
+/* ---------- 3. ENCABEZADO ---------- */
+.encabezado {
+  height: 105px;
+  background: #24282b;
+  border-bottom: 5px solid #1293d4;
+}
+
+.encabezado .contenedor {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.logo span { color: #1293d4; }
+
+.menu {
+  display: flex;
+  gap: 40px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.menu a.actual {
+  color: #1293d4;
+  font-weight: bold;
+}
