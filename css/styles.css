@@ -1,0 +1,156 @@
+/* ========== 1. Base ========== */
+:root {
+  --dark: #24282b;
+  --brand: #1293d4;
+  --accent: #e8491d;
+  --panel: #35424a;
+  --page: #f4f4f4;
+  --card: #e6e6e6;
+  --border: #cccccc;
+  --field-border: #999999;
+  --white: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--page);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+@media (max-width: 1199px) {
+  .container {
+    width: 90%;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ========== 2. Encabezado ========== */
+.site-header {
+  height: 105px;
+  background-color: var(--dark);
+  border-bottom: 5px solid var(--brand);
+  color: var(--white);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.logo {
+  color: var(--white);
+  font-size: 32px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--brand);
+}
+
+.menu {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.menu a {
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.menu a.active {
+  color: var(--brand);
+  font-weight: bold;
+}
+
+/* ========== 3. Boletín ========== */
+.newsletter {
+  padding-block: 25px;
+  background-color: var(--dark);
+  color: var(--white);
+}
+
+.newsletter-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.newsletter h2 {
+  font-size: 22px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 6px;
+}
+
+.newsletter-form input {
+  width: 260px;
+  height: 38px;
+  padding-inline: 10px;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.newsletter-form button {
+  height: 38px;
+  padding-inline: 20px;
+  background-color: var(--accent);
+  color: var(--white);
+  border: none;
+  font-size: 14px;
+}
+
+/* ========== 4. Pie de página ========== */
+.site-footer {
+  padding-block: 32px;
+  background-color: var(--brand);
+  color: var(--white);
+  font-size: 15px;
+  text-align: center;
+}
